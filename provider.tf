@@ -1,4 +1,12 @@
 terraform {
+  cloud {
+    organization = "kaushal-org"
+
+    workspaces {
+      name = "kaushal-ec2-nginx"
+    }
+  }
+
   required_providers {
     aws = {
       source  = "hashicorp/aws"
